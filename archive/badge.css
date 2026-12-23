@@ -1,0 +1,7 @@
+@font-face{font-family:'rc-roboto';font-weight:400;src:url(fonts/roboto-400.woff2) format('woff2')}
+@font-face{font-family:'rc-roboto';font-weight:500;src:url(fonts/roboto-500.woff2) format('woff2')}
+.grecaptcha-badge{width:256px;height:60px;transition:right .3s;position:fixed;bottom:14px;right:-186px;box-shadow:gray 0 0 5px;border-radius:2px;overflow:hidden;display:flex;background:#f9f9f9}
+.grecaptcha-badge:hover{right:4px}
+.archive-rc-logo{width:70px;flex:none;background:url(recaptcha-logo.png) 13px 8px/44px auto no-repeat}
+.archive-rc-text{width:186px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;background:#1a73e8;color:#fff;font:400 13px/20px rc-roboto,helvetica,arial,sans-serif}
+.archive-rc-text strong{font-weight:500}
